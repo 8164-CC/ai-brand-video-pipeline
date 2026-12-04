@@ -1,0 +1,45 @@
+{
+  "title": "一条命令做出一条宣传片",
+  "brand": "Mini Video Pipeline",
+  "theme": "mint",
+  "voice": "zh-CN-YunxiNeural",
+  "speed": 1.1,
+  "target_seconds": [30, 70],
+  "scenes": [
+    {
+      "layout": "hook",
+      "headline": "这条视频，没人动过剪辑软件",
+      "sub": "从一份稿子到成片，全自动",
+      "narration": "你现在看的这条视频，没有人打开过剪辑软件。它从一份稿子开始，自己变成了成片。"
+    },
+    {
+      "layout": "steps",
+      "headline": "它一口气做了五件事",
+      "items": ["逐句配音", "排字幕", "画图解", "合成", "质检"],
+      "narration": "程序先给每句话配音，再按配音的长短排好字幕，然后一帧一帧画出图解，合成视频，最后自己检查一遍。"
+    },
+    {
+      "layout": "list",
+      "headline": "你只需要写好稿子",
+      "items": ["每镜讲一件事", "一句话不超过二十二个字", "说人话，不说套话", "结尾留一句能记住的话"],
+      "narration": "你要做的只有一件事，把稿子写好。每一镜只讲一件事，每句话别太长，说人话，结尾留一句能被记住的话。"
+    },
+    {
+      "layout": "numbers",
+      "headline": "开箱就能用",
+      "items": [
+        {"value": "1", "unit": "条命令", "label": "从稿子到成片"},
+        {"value": "5", "unit": "种版式", "label": "开场、流程、清单、数字、结尾"},
+        {"value": "4", "unit": "套配色", "label": "每条可以不一样"}
+      ],
+      "narration": "一条命令出片，五种版式可以搭配，四套配色轮着用，批量做也不会千篇一律。"
+    },
+    {
+      "layout": "end",
+      "headline": "人只做判断，其余交给流水线",
+      "sub": "代码和方法都已开源",
+      "url": "github.com/8164-CC/ai-brand-video-pipeline",
+      "narration": "人只做判断，其余交给流水线。代码和方法都已经开源，拿去就能用。"
+    }
+  ]
+}

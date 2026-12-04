@@ -65,6 +65,7 @@ skill/ai-brand-video-pipeline/
                            审稿发布、多助手协作、复制到新品牌、踩坑记录、案例
   assets/templates/        品牌档案、频道档案、策划.json、任务单、协调板
   scripts/check_script.py  旁白稿自检（字数→时长、字幕句长、禁用词等）
+demo/                    能直接跑的精简版：一条命令把旁白稿做成带配音字幕的成片
 dist/ai-brand-video-pipeline.skill   可直接安装的打包文件
 ```
 
@@ -72,6 +73,7 @@ dist/ai-brand-video-pipeline.skill   可直接安装的打包文件
 
 - **当手册读**：从 `skill/ai-brand-video-pipeline/SKILL.md` 开始。
 - **装进 Claude**：在 claude.ai 打开 `dist/` 里的 `.skill` 文件保存；Claude Code 用户把 `skill/ai-brand-video-pipeline/` 放到 `~/.claude/skills/`。装好后直接说"帮我搭一条品牌视频自动化流水线"。
+- **直接跑一条**：进入 `demo/`，按里面的 README 安装后运行 `python make_video.py examples/intro.json`。
 - **复制到你的品牌**：按 `references/08-复制到新品牌.md` 的清单，先跑通一条零积分样片再放量。
 
 ## 说明
